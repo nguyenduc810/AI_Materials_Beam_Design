@@ -29,7 +29,9 @@ Quick setup
 
 Prepare data and train VAE
 --------------------------
-1. If you have raw beam image data, place it in `data/` or adjust `train_vae.py` to load your dataset.
+1. If you have raw beam image data, place it in `data/` or adjust `train_vae.py` to load your dataset. (Download from: https://vinuniversity-my.sharepoint.com/:f:/r/personal/tung_nd2_vinuni_edu_vn/Documents/Workspace/Projects/%5BCEI%20Flagship%20VUNI.CEI.FS_0007%5D%20AI-enabled%20Advanced%20Materials/2025%20Inverse%20design/Hollow_core_design/raw_pictures/data/first%20run/cross_line_structures?csf=1&web=1&e=r02KOk)
+
+
 2. Train the VAE:
 
    python train_vae.py --data-dir data --output-dir output
@@ -46,7 +48,7 @@ Important flags:
 - `--no-cuda` : Force CPU-only execution.
 - `--use_svh` : Enable SVH gradient handling (experimental).
 - `--scalar` : Scalarization method, e.g. `ls` or `tch`.
-- `--pf-csv` : Optional path to existing Pareto front CSV to overlay on plots.
+- `--pf-csv` : Optional path to existing Pareto front CSV to overlay on plots. (Download: https://vinuniversity-my.sharepoint.com/:f:/r/personal/tung_nd2_vinuni_edu_vn/Documents/Workspace/Projects/%5BCEI%20Flagship%20VUNI.CEI.FS_0007%5D%20AI-enabled%20Advanced%20Materials/2025%20Inverse%20design/Hollow_core_design/raw_pictures/data/first%20run?csf=1&web=1&e=v0KsTv)
 
 Notes
 -----
